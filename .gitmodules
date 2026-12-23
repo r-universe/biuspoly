@@ -8,9 +8,9 @@
 [submodule "RNFe"]
 	path = RNFe
 	url = https://github.com/biuspoly/RNFe
-[submodule "empresasbr"]
-	path = empresasbr
-	url = https://github.com/biuspoly/empresasbr
+[submodule "cnpjr"]
+	path = cnpjr
+	url = https://github.com/biuspoly/cnpjr
 	subdir = r
 [submodule "veiculosbr"]
 	path = veiculosbr
