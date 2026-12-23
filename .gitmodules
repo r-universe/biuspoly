@@ -1,5 +1,18 @@
 [submodule ".registry"]
 	path = .registry
-	url = https://github.com/r-universe-org/cran-to-git
-	shallow = true
+	url = https://github.com/biuspoly/biuspoly.r-universe.dev
 	branch = HEAD
+[submodule "RJud"]
+	path = RJud
+	url = https://github.com/biuspoly/RJud
+[submodule "RNFe"]
+	path = RNFe
+	url = https://github.com/biuspoly/RNFe
+[submodule "empresasbr"]
+	path = empresasbr
+	url = https://github.com/biuspoly/empresasbr
+	subdir = r
+[submodule "veiculosbr"]
+	path = veiculosbr
+	url = https://github.com/biuspoly/veiculosbr
+	subdir = r
